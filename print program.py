@@ -1,0 +1,8 @@
+A=str(input("Enter the name:"))
+B=int(input("Enter the age:"))
+C=float(input("Enter the height:"))
+print(A,type (A))
+print(B)
+print(C)
+print(type(B))
+print(type(C))
